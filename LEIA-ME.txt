@@ -1,0 +1,11 @@
+NEGOCIUS COMO APP INSTALÁVEL (PWA): SEM leitura de SMS
+=====================================================
+
+1. Ponha TODOS os ficheiros desta pasta num alojamento gratuito com https
+   (por exemplo Netlify, Cloudflare Pages ou GitHub Pages). O telemóvel só instala a partir de https.
+2. No telemóvel, abra o endereço no Chrome > menu (⋮) > "Instalar app" / "Adicionar ao ecrã principal".
+3. Depois da primeira abertura o app funciona sem internet.
+
+NOTA: esta versão NÃO lê SMS (o navegador não deixa). Para o e-Mola automático use o
+negocius-android.zip (APK).
+Os dados ficam ligados ao endereço onde o app foi aberto: use sempre o mesmo endereço.
